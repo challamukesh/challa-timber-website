@@ -1,0 +1,61 @@
+<div class="modal-overlay" *ngIf="isOpen">
+
+  <div class="modal-box">
+
+    <div class="modal-header">
+
+      <h2>Available Timber Products</h2>
+
+      <button class="close-btn" (click)="closeModal()">
+        ✖
+      </button>
+
+    </div>
+
+    <div class="modal-body">
+
+      <div class="product">
+
+        <h4>🪵 Teak Wood</h4>
+
+        <span class="stock available">
+          ✅ In Stock
+        </span>
+
+      </div>
+
+      <div class="product">
+
+        <h4>🪵 Neem Wood</h4>
+
+        <span class="stock unavailable">
+          ❌ Out of Stock
+        </span>
+
+      </div>
+
+      <div class="product">
+
+        <h4>🪵 Rosewood</h4>
+
+        <span class="stock available">
+          ✅ In Stock
+        </span>
+
+      </div>
+
+      <div class="product">
+
+        <h4>🪵 Mango Wood</h4>
+
+        <span class="stock available">
+          ✅ In Stock
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
